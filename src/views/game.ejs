@@ -1,0 +1,19 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>
+    <%= game[0].name %>    
+    </title>
+</head>
+<body>
+    <h1><%= game[0].name %></h1>
+    <p>Description: <%= game[0].description %></p>
+    <p>Publisher: <%= game[0].publisher %></p>
+    <p>Release Year: <%= game[0].releaseyear %></p>
+    <p>Price: <%= game[0].price %></p>
+    <a href=<%= `/games/${game[0].id}/delete`  %>>Remove Game</a>
+    <a href=<%= `/category/${game[0].category}` %>>Return to <%= game[0].category %></a>
+</body>
+</html>

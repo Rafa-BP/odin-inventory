@@ -1,0 +1,23 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Games Inventory</title>
+</head>
+<body>
+    <h1>Test</h1>
+    <h2>Categories</h2>
+    <aside>
+        <ul>
+            <% for (let i = 0; i < categories.length; i++) { %>
+                <li>
+                    <a href=category/<%= categories[i].name %>><%= categories[i].name %></a>
+                </li>
+            <% } %>  
+        </ul>
+        <a href="/category/create">Create Category</a>
+        <a href="/games/create">Create Game</a>
+    </aside>
+</body>
+</html>

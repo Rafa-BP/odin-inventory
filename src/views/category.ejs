@@ -1,0 +1,21 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>
+        <%= title %>
+    </title>
+</head>
+<body>
+    <h1><%= title %></h1>
+    <% for (let i = 0; i < category.length; i++) { %>
+        <li>
+            <a href=/games/<%= category[i].id %>><%= category[i].name %></a>
+        </li>
+    <% } %>  
+    <a href=<%= `/category/${title}/delete` %>>Remove Category</a>
+    <a href="/games/create">Create Game</a>
+    <a href="/">Return to Main Page</a>
+</body>
+</html>
